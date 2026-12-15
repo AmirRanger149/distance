@@ -6,5 +6,9 @@ rust-version.workspace = true
 license.workspace = true
 publish = false
 
+[features]
+default = []
+provider = ["harness-core/provider"]
+
 [dependencies]
 harness-core = { path = "../harness-core" }

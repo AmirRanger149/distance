@@ -32,7 +32,7 @@ The checklists are defined before implementation. Each code slice runs `cargo fm
 | Phase | Acceptance criteria | Status |
 | --- | --- | --- |
 | 0 — Recon | Inspect checkout/toolchain; verify published GPUI and genai APIs and exact source; document decisions and architecture; set up a dependency-free compile checkpoint. | Complete (four gates passed on the dependency-free checkpoint) |
-| 1 — Core skeleton | Workspace and tiny CLI; TOML config; real genai non-streaming call behind an explicit flag, plus an offline CLI/mock path; no secrets in logs. | Not started |
+| 1 — Core skeleton | Workspace and tiny CLI; TOML config; real genai non-streaming call behind an explicit flag, plus an offline CLI/mock path; no secrets in logs. | Mock/config implementation and four default gates pass; optional provider feature implementation is present but dependency downloads are blocked (TLS EOF), so the phase is not fully verified. |
 | 2 — Streaming | Typed event enum, stream normalization (text, reasoning, tool chunks, usage), deterministic mock, cancellation and retry boundaries. | Not started |
 | 3 — Tools and agent loop | Trait/registry; read, write, exact edit, list, grep/glob and shell; all permission modes; path and symlink tests; full mock model → tool → model integration test. | Not started |
 | 4 — GPUI spike | Native window opens; a Tokio runtime in its own thread streams fake text through a channel; a GPUI context task updates an entity with `cx.notify()` without blocking. | Not started |
