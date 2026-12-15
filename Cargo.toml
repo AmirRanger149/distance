@@ -1,0 +1,16 @@
+[workspace]
+resolver = "3"
+members = ["crates/harness-core", "crates/harness-cli"]
+default-members = ["crates/harness-core", "crates/harness-cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.93"
+license = "UNLICENSED"
+
+[workspace.dependencies]
+# Exact versions are intentional: these APIs move quickly.
+genai = "=0.7.7"
+gpui = "=0.3.0"
+gpui_platform = "=0.3.0"
