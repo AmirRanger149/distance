@@ -1,0 +1,18 @@
+[package]
+name = "harness-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[features]
+default = []
+provider = ["dep:genai", "dep:serde_json", "dep:futures", "dep:tokio", "dep:thiserror"]
+
+[dependencies]
+genai = { workspace = true, optional = true }
+serde_json = { workspace = true, optional = true }
+futures = { workspace = true, optional = true }
+tokio = { workspace = true, optional = true }
+thiserror = { workspace = true, optional = true }
